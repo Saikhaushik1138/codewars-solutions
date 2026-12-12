@@ -1,0 +1,11 @@
+# 🛡️ Kata-Sync
+
+![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white)
+![Auto-Sync](https://img.shields.io/badge/Sync-Automated-brightgreen?style=for-the-badge)
+
+Welcome! This repository is automatically updated with my solutions to various algorithmic problems on [Codewars](https://www.codewars.com).
+
+## 🚀 Solved Problems
+| ⚡ Problem | 🥋 Difficulty | 🛠️ Language | 📜 Solution | 📅 Date |
+| :--- | :--- | :--- | :--- | :--- |
+| [DNA to RNA Conversion](https://www.codewars.com/kata/5556282156230d0e5e000089) | 8-kyu | java | [Solution](codewars/java/8-kyu/dna-to-rna-conversion.java) | 12/12/2026 |
