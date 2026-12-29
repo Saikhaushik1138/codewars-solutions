@@ -11,3 +11,4 @@ Welcome! This repository is automatically updated with my solutions to various a
 | [DNA to RNA Conversion](https://www.codewars.com/kata/5556282156230d0e5e000089) | 8-kyu | java | [Solution](codewars/java/8-kyu/dna-to-rna-conversion.java) | 12/12/2026 |
 | [Convert a Number to a String!](https://www.codewars.com/kata/5265326f5fda8eb1160004c8) | 8-kyu | java | [Solution](codewars/java/8-kyu/convert-a-number-to-a-string.java) | 12/12/2026 |
 | [Reversed Strings](https://www.codewars.com/kata/5168bb5dfe9a00b126000018) | 8-kyu | java | [Solution](codewars/java/8-kyu/reversed-strings.java) | 12/29/2026 |
+| [Simple Fun #63: Shape Area](https://www.codewars.com/kata/5893e0c41a88085c330000a0) | 8-kyu | c | [Solution](codewars/c/8-kyu/simple-fun-63-shape-area.c) | 12/29/2026 |
